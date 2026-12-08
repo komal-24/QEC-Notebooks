@@ -1,0 +1,6 @@
+stim
+pymatching
+numpy
+scipy
+jupyter
+notebook
